@@ -25,4 +25,4 @@
 ---
 
 ### 📫 Find Me Online
-- **LinkedIn:** https://www.linkedin.com/in/abhinavmb/ **
+- **LinkedIn:** [Abhinav MB](https://www.linkedin.com/in/)
