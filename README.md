@@ -25,4 +25,4 @@
 ---
 
 ### 📫 Find Me Online
-- **LinkedIn:** [Abhinav MB](https://www.linkedin.com/in/) *(Add your custom profile URL)*
+- **LinkedIn:** [Abhinav MB](https://www.linkedin.com/in/) **
