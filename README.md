@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Abhinav MB 👋 (`OhSentry`)
 
-<!--
-**OhSentry/OhSentry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> B.Tech AI & ML '30 @ SNGCE ⚡  
+> Building Python systems, exploring ML models, and diving into full-stack automation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Stack
+- **Core Languages:** Python
+- **Frameworks & Libs:** Discord.py / Nextcord, Asyncio
+- **Deployment & Environments:** Railway, Git, VS Code, Linux
+- **Focus Areas:** Data Structures, Logic Building, Machine Learning Foundations
+
+---
+
+### 🚀 Featured Project
+- 🤖 **[Sentry](https://github.com/OhSentry/Sentry):** Custom modular Python Discord bot deployed on Railway.
+
+---
+
+### 📊 GitHub Stats
+![OhSentry's GitHub stats](https://github-readme-stats.vercel.app/api?username=OhSentry&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OhSentry&layout=compact&theme=dark)
+
+---
+
+### 📫 Find Me Online
+- **LinkedIn:** [Abhinav MB](https://www.linkedin.com/in/) *(Add your custom profile URL)*
